@@ -5,7 +5,7 @@ homepage: https://github.com/rustwizard/block_copy_command
 repository: https://github.com/rustwizard/block_copy_command
 source: https://github.com/rustwizard/block_copy_command/archive/refs/tags/v0.1.4.tar.gz
 description: PostgreSQL extension that blocks COPY commands via a configurable ProcessUtility hook
-license: BSD-3-Clause
+license: LicenseRef-MITNC-1.0
 keywords:
   - security
   - copy

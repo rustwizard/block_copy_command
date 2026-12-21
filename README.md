@@ -320,4 +320,6 @@ Runs the unit tests embedded in the source using pgrx's own managed PostgreSQL i
 
 ## License
 
-See [LICENSE](LICENSE).
+The original source code is licensed under the [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE). This is a source-available license, not OSI-approved open source.
+
+Third-party dependencies and files retain their respective licenses.

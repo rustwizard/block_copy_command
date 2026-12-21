@@ -6,7 +6,7 @@ description = "PostgreSQL extension that blocks COPY commands via a configurable
 authors = ["RustWizard"]
 repository = "https://github.com/rustwizard/block_copy_command"
 homepage = "https://github.com/rustwizard/block_copy_command"
-license = "BSD-3-Clause"
+license-file = "LICENSE"
 keywords = ["postgresql", "pgrx", "security", "copy", "hook"]
 categories = ["database"]
 
